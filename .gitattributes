@@ -1,0 +1,5 @@
+* text=auto
+*.ino text
+*.md text
+*.kicad_pcb text
+*.pdf binary

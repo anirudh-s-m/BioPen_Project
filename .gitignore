@@ -1,0 +1,21 @@
+# Arduino / PlatformIO build output
+build/
+*.elf
+*.hex
+*.bin
+*.eep
+.pio/
+.vscode/
+
+# KiCad backups and temp files
+*-backups/
+*.kicad_prl
+*.lck
+fp-info-cache
+_autosave-*
+
+# OS / editor junk
+Thumbs.db
+desktop.ini
+.DS_Store
+*~
