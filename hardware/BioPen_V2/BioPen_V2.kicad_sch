@@ -12465,7 +12465,7 @@
 				)
 			)
 		)
-		(property "Value" "FerriteBead"
+		(property "Value" "600R@100MHz"
 			(at 128.2192 43.18 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12475,7 +12475,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
 			(at 128.27 50.038 90)
 			(hide yes)
 			(show_name no)
