@@ -10654,7 +10654,7 @@
 				)
 			)
 		)
-		(property "Value" "SMBJ13CA"
+		(property "Value" "SMBJ12CA"
 			(at 63.5 33.02 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12089,7 +12089,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "Device:C_Polarized")
 		(at 161.29 60.96 0)
 		(unit 1)
 		(body_style 1)
@@ -12110,7 +12110,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22uF 10V"
+		(property "Value" "22uF 16V tantalum"
 			(at 163.83 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12121,7 +12121,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B"
 			(at 161.29 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -12143,7 +12143,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "Polarized capacitor"
 			(at 161.29 60.96 0)
 			(hide yes)
 			(show_name no)
